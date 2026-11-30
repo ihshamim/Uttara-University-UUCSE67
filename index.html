@@ -327,6 +327,156 @@
         .font-bangla, .font-bangla *:not(i) {
             font-family: 'Hind Siliguri', sans-serif !important;
         }
+
+        /* Keep the portal focused on its content rather than decorative effects. */
+        body {
+            background: #f4f6f5;
+            color: #23313a;
+        }
+
+        .dark body {
+            background: #111a20;
+            color: #e6edf0;
+        }
+
+        .bg-mesh-light {
+            background-color: #f4f6f5;
+            background-image: radial-gradient(#dce3e1 0.7px, transparent 0.7px);
+            background-size: 22px 22px;
+        }
+
+        .dark .bg-mesh-dark {
+            background-color: #111a20;
+            background-image: radial-gradient(#27343b 0.7px, transparent 0.7px);
+            background-size: 22px 22px;
+        }
+
+        .glass-nav {
+            background: rgba(248, 250, 249, 0.94);
+            border-bottom-color: #e1e7e5;
+            box-shadow: 0 2px 12px rgba(28, 45, 54, 0.05);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .dark .glass-nav {
+            background: rgba(17, 26, 32, 0.94);
+            border-bottom-color: #29363d;
+        }
+
+        .glass-card {
+            background: #fff;
+            border: 1px solid #e1e7e5;
+            border-radius: 0.9rem;
+            box-shadow: 0 2px 8px rgba(28, 45, 54, 0.035);
+            transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+        }
+
+        .glass-card::before {
+            display: none;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-2px);
+            background: #fff;
+            border-color: #b7cbc7;
+            box-shadow: 0 7px 18px rgba(28, 45, 54, 0.08);
+        }
+
+        .dark .glass-card {
+            background: #19252c;
+            border-color: #2b3a42;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+        }
+
+        .dark .glass-card:hover {
+            background: #1d2b33;
+            border-color: #496963;
+            box-shadow: 0 7px 18px rgba(0, 0, 0, 0.2);
+        }
+
+        .icon-bounce {
+            transition: transform 180ms ease;
+        }
+
+        .glass-card:hover .icon-bounce {
+            transform: scale(1.04);
+            filter: none;
+        }
+
+        .btn-glow::after,
+        .btn-shimmer::before {
+            display: none;
+        }
+
+        .btn-outline-pulse {
+            animation: none;
+        }
+
+        .animate-gradient-text,
+        .animate-blob,
+        .animate-drift,
+        .animate-drift-slow {
+            animation: none;
+            display: none;
+        }
+
+        .animate-fade-up {
+            animation: none;
+            opacity: 1;
+        }
+
+        .animate-spin-slow,
+        .animate-spin-reverse,
+        .animate-load-bar {
+            animation: none;
+        }
+
+        #app-preview .device-frame {
+            background: #fff;
+            border: 1px solid #dce4e1;
+            border-radius: 1.6rem;
+            box-shadow: 0 18px 48px rgba(28, 45, 54, 0.14);
+        }
+
+        #app-preview .device-frame::after {
+            display: none;
+        }
+
+        #app-preview .device-frame > div[class*="top-[100px]"],
+        #app-preview .device-frame > div[class*="top-[150px]"],
+        #app-preview .device-frame > div[class*="top-[220px]"],
+        #app-preview .device-frame > div[class*="top-[170px]"] {
+            display: none;
+        }
+
+        .dark #app-preview .device-frame {
+            background: #19252c;
+            border-color: #2b3a42;
+            box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35);
+        }
+
+        footer[class~="bg-white/60"] {
+            background: rgba(248, 250, 249, 0.9);
+            box-shadow: none;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+        }
+
+        .dark footer[class~="bg-white/60"] {
+            background: rgba(17, 26, 32, 0.9);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
     </style>
 </head>
 <body class="bg-mesh-light bg-mesh-dark text-slate-800 dark:text-slate-100 antialiased selection:bg-primary selection:text-white flex flex-col min-h-screen overflow-x-hidden">
