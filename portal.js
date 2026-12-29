@@ -19,7 +19,7 @@ function render() {
   if (frame.hasAttribute('src')) get('label').textContent = bn ? 'আবার লোড করুন' : 'Reload preview';
 }
 root.lang = read('app-lang') === 'bn' ? 'bn' : 'en';
-root.dataset.theme = read('color-theme') === 'light' ? 'light' : 'dark';
+root.dataset.theme = read('color-theme') === 'dark' ? 'dark' : 'light';
 get('lang').onclick = () => {
   root.lang = root.lang === 'bn' ? 'en' : 'bn';
   save('app-lang', root.lang);
@@ -29,16 +29,30 @@ get('theme').onclick = () => {
   root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
   save('color-theme', root.dataset.theme);
 };
+let group = 'all';
+const groups = document.querySelector('.groups');
+groups.hidden = false;
 function filter() {
   const terms = input.value.normalize().toLowerCase().trim().split(/\s+/);
   for (const card of cards) {
     const text = (card.textContent + ' ' + card.dataset.tags).normalize().toLowerCase();
-    card.hidden = !terms.every(term => text.includes(term));
+    card.hidden = (group !== 'all' && card.dataset.section !== group) || !terms.every(term => text.includes(term));
   }
   get('empty').hidden = cards.some(card => !card.hidden);
 }
-input.oninput = filter;
-get('clear').onclick = () => { input.value = ''; filter(); input.focus(); };
+function selectGroup(value) {
+  group = value;
+  for (const button of groups.children) {
+    button.setAttribute('aria-pressed', String(button.dataset.group === group));
+  }
+  filter();
+}
+groups.onclick = event => {
+  const button = event.target.closest('button');
+  if (button) selectGroup(button.dataset.group);
+};
+input.oninput = () => selectGroup('all');
+get('clear').onclick = () => { input.value = ''; selectGroup('all'); input.focus(); };
 function load() {
   frame.hidden = false;
   frame.src = frame.dataset.src;
@@ -48,3 +62,4 @@ get('load').onclick = load;
 document.querySelector('a[href="#app-preview"]').onclick = () => { if (frame.hidden) load(); };
 if (location.hash === '#app-preview') load();
 render();
+
