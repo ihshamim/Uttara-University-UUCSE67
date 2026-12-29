@@ -52,4 +52,6 @@ Keep the AppSheet view ID `Calender` unchanged. Update the asset query strings i
 
 ---
 
+[University logo](https://www.uttara.ac.bd/wp-content/uploads/2024/10/UU-New-logo-mobile-version.png) and [campus photograph](https://www.uttara.ac.bd/wp-content/uploads/2025/12/Uttara_University_Iconic_Campus.webp) courtesy of Uttara University.
+
 Maintained by [IH Shamim](https://ihshamim.pro.bd/) · [Credits](CREDITS.txt) · [License](LICENSE)

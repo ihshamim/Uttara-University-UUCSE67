@@ -20,11 +20,11 @@ header{background:var(--surface)}
 .utility a{min-height:38px}
 .utility a:last-child,.primary{background:#ffca52;color:#082447;padding:0 18px}
 header>.row{min-height:88px}
-.logo{font:700 27px/1.15 Georgia,Hind,serif;color:var(--accent);gap:13px}
+
 small{display:block;font:700 13px/1.6 Man,Hind,sans-serif;color:var(--dim);letter-spacing:.05em}
 i{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:10px;background:#e6efff;color:#114a96}
-.logo i{background:#0b3874;color:#ffce65;border-radius:50%;width:54px;height:54px;box-shadow:inset 0 0 0 3px #0b3874,inset 0 0 0 4px #ffce65}
-.logo svg{width:30px;height:30px}
+
+
 button,.install,.buttons a,label{padding:0 16px;min-height:44px;border-radius:7px;border:1px solid var(--line);font-size:14px}
 #theme{padding:0;width:44px}
 .install,#load,.groups [aria-pressed=true]{background:#104687;border-color:#104687;color:white}
@@ -35,7 +35,7 @@ nav a:last-child{border-inline-end:1px solid #ffffff26}
 nav a:hover,.utility a:hover{background:#ffcf67;color:#092951}
 .hero{background:linear-gradient(108deg,#051d42,#103a74 62%,#245897);color:white}
 .scene{position:relative;isolation:isolate;overflow:hidden}
-.sky{position:absolute;bottom:0;right:0;width:50%;height:auto;z-index:-1}
+
 .intro{padding:36px 0 40px}
 .tag,.buttons{display:flex;align-items:center;justify-content:flex-start;gap:12px}
 .tag{color:#ffda81;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:13px}
@@ -81,24 +81,24 @@ html{scroll-behavior:smooth}
 @media(max-width:860px){
 .cards{grid-template-columns:repeat(2,1fr)}
 .install{display:none}
-.logo{font-size:22px}
+
 nav a{font-size:14px}
 }
 @media(max-width:700px){
 .utility .row{justify-content:space-between;font-size:12px;gap:4px}
 .utility a:last-child{padding:0 8px}
 header>.row{min-height:72px}
-.row,.logo{gap:7px}
-.logo{font-size:18px}
-.logo i{width:38px;height:38px}
-.logo svg{width:22px}
+
+
+
+
 small{font-size:11px}
 #lang{padding:0 9px}
 #lang svg,nav a:last-child,.card>svg{display:none}
 nav a{font-size:13px;min-height:44px}
 nav a:first-child{flex:1.3}
 .intro{padding:24px 0 28px}
-.sky{width:65%;right:-18%;opacity:.4}
+
 .tag{font-size:11px}
 h1{font-size:clamp(29px,7vw,38px);margin:12px 0 20px;text-shadow:0 2px 6px #061e48}
 .buttons a{padding:0 11px;font-size:13px}
@@ -114,8 +114,8 @@ label,input{width:100%}
 h2{font-size:21px}
 }
 @media(max-width:370px){
-.logo{font-size:16px}
-.logo i{display:none}
+
+
 nav a,.groups button,.buttons a{font-size:12px}
 .utility .row{font-size:11px}
 }
@@ -134,14 +134,14 @@ nav a:focus-visible,.hero a:focus-visible,.utility a:focus-visible{outline:3px s
   .utility .row{font-size:clamp(11px,3.2vw,14px)}
   .utility a:last-child{padding-inline:6px}
   .actions{flex-shrink:0}
-  .logo{flex:1;justify-content:flex-start;min-width:140px}
-  .logo div{min-width:0}
-  .logo small{letter-spacing:0}
+
+
+
   nav a{padding-inline:2px;line-height:1.3}
   .intro{background:linear-gradient(90deg,#08254c 15%,#08254c99 55%,transparent)}
   .scene{overflow:visible}
   .hero{overflow:hidden}
-  .sky{opacity:.65;right:-10%;width:57%}
+
   .buttons a{background:#092b59;font-size:13px;padding-inline:10px}
   .buttons .primary{background:#ffca52;color:#082447}
   .groups button{flex:1 0 auto}
@@ -154,14 +154,14 @@ nav a:focus-visible,.hero a:focus-visible,.utility a:focus-visible{outline:3px s
   iframe{height:75svh}
 }
 @media(max-width:380px){
-  .logo i{display:none}
+
   .groups button{font-size:12px;padding-inline:4px}
   .buttons{gap:6px}
   .buttons a{font-size:12px;padding-inline:8px}
 }
 @media(prefers-reduced-motion:no-preference){
   .intro{animation:enter .45s ease-out}
-  .sky{animation:enter .65s ease-out}
+
   .card:not([hidden]){animation:enter .25s ease-out}
   .card i{transition:transform .22s ease}
   @keyframes enter{from{opacity:0;translate:0 6px}}
@@ -170,3 +170,35 @@ nav a:focus-visible,.hero a:focus-visible,.utility a:focus-visible{outline:3px s
   .card:hover i{transform:scale(1.07)}
 }
 @media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
+
+/* Official university wordmark and main entrance */
+.brand{gap:20px;padding:7px 0}
+.brand img{display:block;width:151px;height:auto;background:white;border-radius:4px}
+.brand small{border-left:1px solid var(--line);padding-left:18px;font-size:15px;font-weight:700;color:var(--ink)}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#07264e}
+.scene{isolation:auto;overflow:visible}
+.campus{position:absolute;inset:0 0 0 44%;z-index:-1}
+.campus img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 46%}
+.campus::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07264e 0%,rgba(7,38,78,.87) 13%,transparent 47%)}
+.intro{background:none;max-width:56%;padding:42px 0}
+h1{font-size:clamp(32px,3.85vw,54px);text-shadow:0 2px 6px #07264e}
+@media(min-width:1500px){
+  .campus{left:48%;max-width:1000px}
+  .campus::after{background:linear-gradient(90deg,#07264e,transparent 35%,transparent 86%,#07264e)}
+}
+@media(max-width:860px){
+  .brand img{width:132px}
+  .brand{gap:12px}
+  .brand small{font-size:13px;padding-left:12px}
+}
+@media(max-width:700px){
+  .brand{flex-direction:column;gap:0;align-items:flex-start;padding:6px 0}
+  .brand img{width:116px}
+  .brand small{font-size:11px;letter-spacing:0;border:none;padding:2px 0 0}
+  .campus{position:relative;inset:auto;height:clamp(132px,41vw,220px)}
+  .campus img{object-position:50% 44%}
+  .campus::after{background:linear-gradient(transparent 57%,#07264e)}
+  .intro{max-width:none;padding:0 0 22px;text-align:center}
+  .buttons,.tag{justify-content:center}
+  h1{font-size:clamp(28px,7.8vw,36px);margin:8px 0 16px}
+}
