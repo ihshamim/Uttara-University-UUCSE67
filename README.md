@@ -1,4 +1,4 @@
-<a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><img src="./campus.svg" width="100%" alt="Uttara University · CSE 67 Evening · Open the student portal"></a>
+<a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><img src="./campus.svg" width="100%" alt="Uttara University logo and campus · Open the CSE 67 Evening student portal"></a>
 
 <p align="center">
   <a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><strong>Open student portal</strong></a>　 · 　
@@ -44,7 +44,7 @@ Serve the repository root with `python -m http.server 8000`. Open [localhost](ht
 | [index.html](index.html) | Navigation, bilingual labels, search keywords and links |
 | [portal.css](portal.css) | Layout, local fonts, themes and reduced-motion styles |
 | [portal.js](portal.js) | Search, filters, saved preferences and on-demand preview |
-| [campus.svg](campus.svg) | Animated campus illustration for this README |
+| [campus.svg](campus.svg) | Animated README banner with the university logo and campus photograph |
 
 Keep the AppSheet view ID `Calender` unchanged. Update the asset query strings in the HTML when publishing CSS or JavaScript changes. Keep student records and credentials out of the repository.
 
