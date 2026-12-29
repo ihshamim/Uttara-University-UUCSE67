@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="54" viewBox="0 0 222 54" role="img" aria-label="AppSheet">
+<defs>
+<linearGradient id="base" x2="1" y2=".45"><stop stop-color="#123e77"/><stop offset="1" stop-color="#061e43"/></linearGradient>
+<linearGradient id="s"><stop stop-color="white" stop-opacity="0"/><stop offset=".5" stop-color="white" stop-opacity=".19"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+<clipPath id="edge"><rect x="1" y="1" width="220" height="52" rx="11"/></clipPath>
+</defs>
+<style>
+@keyframes pass{0%{transform:translateX(0)}30%,100%{transform:translateX(330px)}}
+@keyframes nudge{0%,14%,30%,100%{transform:translate(0,0)}22%{transform:translate(2px,-2px)}}
+@media(prefers-reduced-motion:no-preference){.light{animation:pass 7s ease-in-out 0.55s infinite}.arrow{animation:nudge 7s ease-in-out 0.55s infinite}}
+</style>
+<rect x="1" y="1" width="220" height="52" rx="11" fill="url(#base)" stroke="#6084ac"/>
+<g clip-path="url(#edge)"><path d="M0 0h52L37 54H0Z" fill="#fff" opacity=".12"/><path class="light" d="M-65 0H0L-18 54H-83Z" fill="url(#s)"/></g>
+<g fill="none" stroke="#ffd16b" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8">
+<path transform="translate(11 15)" d="M12 2 2 8l10 6 10-6z M2 12l10 6 10-6 M2 16l10 6 10-6"/><path class="arrow" d="M195 33l11-11m-10 0h10v10"/></g>
+<text x="118" y="32.5" text-anchor="middle" fill="#ffffff" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="16">AppSheet</text>
+</svg>

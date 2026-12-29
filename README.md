@@ -1,9 +1,9 @@
 <a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><img src="./campus.svg" width="100%" alt="Uttara University logo and campus · Open the CSE 67 Evening student portal"></a>
 
 <p align="center">
-  <a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><strong>Open student portal</strong></a>　 · 　
-  <a href="https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Main%20Menu">AppSheet</a>　 · 　
-  <a href="https://erp.uttara.ac.bd/">My UU ERP</a>
+  <a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><img src="./open-portal.svg" width="222" height="54" alt="Open student portal"></a>
+  <a href="https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Main%20Menu"><img src="./open-appsheet.svg" width="222" height="54" alt="AppSheet"></a>
+  <a href="https://erp.uttara.ac.bd/"><img src="./open-erp.svg" width="222" height="54" alt="My UU ERP"></a>
 </p>
 
 A student-run portal for Uttara University’s **67th evening batch of B.Sc. in Computer Science and Engineering**. Check your class schedule, find a course or reach your advisor in English or বাংলা.

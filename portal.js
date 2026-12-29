@@ -23,7 +23,7 @@ root.dataset.theme = read('color-theme') === 'dark' ? 'dark' : 'light';
 get('lang').onclick = () => {
   root.lang = root.lang === 'bn' ? 'en' : 'bn';
   save('app-lang', root.lang);
-  render();
+  render(); filter();
 };
 get('theme').onclick = () => {
   root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
@@ -38,7 +38,9 @@ function filter() {
     const text = (card.textContent + ' ' + card.dataset.tags).normalize().toLowerCase();
     card.hidden = (group !== 'all' && card.dataset.section !== group) || !terms.every(term => text.includes(term));
   }
-  get('empty').hidden = cards.some(card => !card.hidden);
+  const count = cards.filter(card => !card.hidden).length;
+  get('empty').hidden = count > 0;
+  get('total').textContent = count.toLocaleString(root.lang);
 }
 function selectGroup(value) {
   group = value;
@@ -51,15 +53,26 @@ groups.onclick = event => {
   const button = event.target.closest('button');
   if (button) selectGroup(button.dataset.group);
 };
-input.oninput = () => selectGroup('all');
+input.oninput = filter;
 get('clear').onclick = () => { input.value = ''; selectGroup('all'); input.focus(); };
 function load() {
   frame.hidden = false;
   frame.src = frame.dataset.src;
-  render();
+  render(); filter();
 }
 get('load').onclick = load;
 document.querySelector('a[href="#app-preview"]').onclick = () => { if (frame.hidden) load(); };
 if (location.hash === '#app-preview') load();
 render();
-
+filter();
+document.addEventListener('keydown', event => {
+  if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey ||
+      event.target.matches('input,textarea,select,[contenteditable]')) return;
+  event.preventDefault();
+  input.focus();
+  input.select();
+});
+document.querySelector('nav a[href="#resources"]').addEventListener('click', () => {
+  input.value = '';
+  selectGroup('all');
+});
