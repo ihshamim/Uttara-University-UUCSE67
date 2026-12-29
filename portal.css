@@ -202,3 +202,11 @@ h1{font-size:clamp(32px,3.85vw,54px);text-shadow:0 2px 6px #07264e}
   .buttons,.tag{justify-content:center}
   h1{font-size:clamp(28px,7.8vw,36px);margin:8px 0 16px}
 }
+@media(min-width:701px){
+  header{background:#082954;color:white}
+  header>.row{border-top:1px solid #ffffff30}
+  .brand img{background:transparent;width:185px}
+  .brand small{color:white;border-color:#ffffff55}
+  .actions button{border-color:#ffffff60}
+  .actions :focus-visible,.brand:focus-visible{outline-color:#ffca52}
+}

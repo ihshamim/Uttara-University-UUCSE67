@@ -15,7 +15,7 @@ figcaption{padding:8px 0;font-weight:bold}
 for(const [w,h] of [[320,640],[375,812],[430,932],[360,800],[390,844],[414,896],[768,1024],[844,390],[1024,768],[1366,768]]){
  const box=document.createElement('figure'), title=document.createElement('figcaption'), frame=document.createElement('iframe');
  frame.width=w; frame.height=h; frame.title=title.textContent=w+' × '+h;
- frame.src='./index.html?v=campus3';
+ frame.src='./index.html?v=uu4';
  frame.onload=async()=>{
  const doc=frame.contentDocument;
  await doc.fonts.ready;
