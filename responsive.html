@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CSE 67 | Responsive layout check</title>
+<style>
+body{font:16px system-ui;margin:12px;background:#eaf0f8;color:#092854}
+main{display:flex;gap:14px;flex-wrap:wrap}
+figure{margin:0}iframe{display:block;border:0;background:white}
+figcaption{padding:8px 0;font-weight:bold}
+</style>
+<h1>CSE 67 · Layout check</h1>
+<p>Each frame loads the live portal. Change language or theme in one frame and reload this page to apply it to all sizes.</p>
+<main></main>
+<script>
+for(const [w,h] of [[320,640],[375,812],[430,932],[360,800],[390,844],[414,896],[768,1024],[844,390],[1024,768],[1366,768]]){
+ const box=document.createElement('figure'), title=document.createElement('figcaption'), frame=document.createElement('iframe');
+ frame.width=w; frame.height=h; frame.title=title.textContent=w+' × '+h;
+ frame.src='./index.html?v=mobile2';
+ frame.onload=async()=>{
+ const doc=frame.contentDocument;
+ await doc.fonts.ready;
+ const report=()=>{
+ const root=doc.documentElement;
+ const overflow=root.scrollWidth-root.clientWidth;
+ const clipped=[...doc.querySelectorAll('a,button,.groups,.card span,h1,h2')].filter(el=>el.clientWidth&&el.scrollWidth>el.clientWidth+2);
+ title.textContent=frame.title+' · '+(overflow?overflow+'px overflow':clipped.length?clipped.length+' clipped':'Fits');
+ };
+ new ResizeObserver(report).observe(doc.body);report();
+ };
+ box.append(title,frame);document.querySelector('main').append(box);
+}
+</script></html>

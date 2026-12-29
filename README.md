@@ -1,21 +1,55 @@
-# Uttara University · CSE 67 Evening
+<a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><img src="./campus.svg" width="100%" alt="Uttara University · CSE 67 Evening · Open the student portal"></a>
 
-A bilingual academic portal for the 67th evening batch of B.Sc. in Computer Science and Engineering at Uttara University.
+<p align="center">
+  <a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><strong>Open student portal</strong></a>　 · 　
+  <a href="https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Main%20Menu">AppSheet</a>　 · 　
+  <a href="https://erp.uttara.ac.bd/">My UU ERP</a>
+</p>
 
-[Open AppSheet](https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Main%20Menu) · [My UU ERP](https://erp.uttara.ac.bd/) · [University website](https://www.uttara.ac.bd/) · [Telegram for app users](https://t.me/UUCSE67)
+A student-run portal for Uttara University’s **67th evening batch of B.Sc. in Computer Science and Engineering**. Check your class schedule, find a course or reach your advisor in English or বাংলা.
 
-## Find a resource
+## Academic desk
 
-Search in English or বাংলা for a class routine, notices, courses, the calendar, students, teachers or advisors. Use **View here** for an embedded AppSheet session. If your browser blocks sign-in inside the preview, open the portal in a new tab.
+| Resource | What you’ll find |
+| :--- | :--- |
+| [Class routine](https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Class%20Routine) | ক্লাসের সময়সূচি |
+| [Special notices](https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Notice) | বিশেষ নোটিশ |
+| [Courses](https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Courses) | কোর্সের তালিকা |
+| [Academic calendar](https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Calender) | একাডেমিক ক্যালেন্ডার |
 
-বাংলা বা ইংরেজিতে লিখে রুটিন, নোটিশ, কোর্স ও শিক্ষক পরিচিতি খুঁজুন। মোবাইলে অ্যাপ যোগ করতে **মোবাইলে ইনস্টল** বেছে নিন।
+## People and services
 
-## Maintenance
+| Directory | Student services |
+| :--- | :--- |
+| [Students](https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Student%20Details) | [My UU ERP](https://erp.uttara.ac.bd/) |
+| [Faculty members](https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Faculty%20Members) | [University website](https://www.uttara.ac.bd/) |
+| [Advisors](https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Advisors) | [Telegram for app users](https://t.me/UUCSE67) |
+| [Community](https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Community) | [Install on mobile](https://www.appsheet.com/newshortcut/4c016327-ba3c-45d6-abef-1b029d12acb2) |
 
-- Serve this directory as a static site. No build step or API key is needed.
-- Edit the links in index.html. The calendar deep link uses the original AppSheet view ID “Calender”.
-- portal.css handles layout and themes. portal.js stores language and theme preferences locally and filters links on the device.
-- AppSheet manages access to records. Never commit student records or credentials here.
-- See CREDITS.txt for the bundled font and Lucide icon licenses.
+## Finding a resource
 
-Maintained by [IH Shamim](https://ihshamim.pro.bd/)
+**বাংলা** · সার্চ বক্সে `রুটিন` বা `নোটিশ` লিখুন। শিক্ষক বা উপদেষ্টা খুঁজতে **পরিচিতি** চাপুন। ফোনে অ্যাপ যোগ করতে **সেবা → মোবাইলে ইনস্টল** বেছে নিন।
+
+**English** · Search for `routine` or `notice` in either language. Choose **People** for faculty and advisors or **Services** for ERP and mobile installation.
+
+Use **Preview here** to open AppSheet inside the portal. If sign-in stalls, select **Open in new tab**. Access to individual records depends on your AppSheet account.
+
+<details>
+<summary><strong>Development and layout checks</strong></summary>
+
+Serve the repository root with `python -m http.server 8000`. Open [localhost](http://localhost:8000/) or use the [responsive layout check](https://ihshamim.github.io/Uttara-University-UUCSE67/responsive.html) to compare screen sizes. Test both languages, both themes and a search with no matches.
+
+| File | Responsibility |
+| --- | --- |
+| [index.html](index.html) | Navigation, bilingual labels, search keywords and links |
+| [portal.css](portal.css) | Layout, local fonts, themes and reduced-motion styles |
+| [portal.js](portal.js) | Search, filters, saved preferences and on-demand preview |
+| [campus.svg](campus.svg) | Animated campus illustration for this README |
+
+Keep the AppSheet view ID `Calender` unchanged. Update the asset query strings in the HTML when publishing CSS or JavaScript changes. Keep student records and credentials out of the repository.
+
+</details>
+
+---
+
+Maintained by [IH Shamim](https://ihshamim.pro.bd/) · [Credits](CREDITS.txt) · [License](LICENSE)
