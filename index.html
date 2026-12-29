@@ -8,8 +8,18 @@
 <meta name="referrer" content="no-referrer">
 <meta name="author" content="IH Shamim">
 <link rel="icon" href="uu-icon.png" sizes="32x32">
-<link rel="stylesheet" href="portal.css?v=student6">
-<script src="portal.js?v=student6" defer></script>
+<script>
+// Apply saved preferences before the first paint.
+try {
+  const page = document.documentElement;
+  if (localStorage.getItem('color-theme') === 'dark') page.dataset.theme = 'dark';
+  if (localStorage.getItem('app-lang') === 'bn') page.lang = 'bn';
+} catch {}
+</script>
+<link rel="preload" href="manrope-b.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="hind-siliguri-b.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="portal.css?v=qc7">
+<script src="portal.js?v=qc7" defer></script>
 </head><body id="top"><a class="skip" href="#resources"><span lang="en">Skip to resources</span><span lang="bn">রিসোর্সে যান</span></a>
 <header>
 <div class="utility"><div class="wrap row"><time id="today"></time>
@@ -419,7 +429,7 @@
 </svg>
 </a></div>
 <p><span lang="en">Sign in through AppSheet if prompted. If the page stays blank, open it in a new tab.</span><span lang="bn">প্রয়োজনে AppSheet-এ সাইন ইন করুন। পেজ ফাঁকা থাকলে নতুন ট্যাবে খুলুন।</span></p>
-<button id="load"><svg aria-hidden="true" viewBox="0 0 24 24"
+<div class="preview-actions"><button id="load"><svg aria-hidden="true" viewBox="0 0 24 24"
   fill="none"
   stroke="currentColor"
   stroke-width="1.8"
@@ -432,7 +442,7 @@
   <path d="M8 16H3v5" />
 </svg>
 <span id="label"><span lang="en">Load preview</span><span lang="bn">প্রিভিউ দেখুন</span></span></button>
-<button id="close-preview" hidden><span lang="en">Close preview</span><span lang="bn">প্রিভিউ বন্ধ করুন</span></button>
+<button id="close-preview" hidden><span lang="en">Close preview</span><span lang="bn">প্রিভিউ বন্ধ করুন</span></button></div>
 <iframe hidden title="UU CSE 67 AppSheet" data-src="https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2" allow="geolocation; microphone; camera"></iframe></section>
 </main><footer class="wrap row"><div>© 2026 UU CSE 67 · <span lang="en">Developed by</span><span lang="bn">তৈরি করেছেন</span> <a href="https://ihshamim.pro.bd/" rel="noopener noreferrer" target="_blank">IH Shamim · 1123</a></div><a href="#top"><span lang="en">Back to top</span><span lang="bn">উপরে যান</span><svg aria-hidden="true" viewBox="0 0 24 24"
   fill="none"

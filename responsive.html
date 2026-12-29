@@ -12,18 +12,25 @@ figcaption{padding:8px 0;font-weight:bold}
 <p>Each frame loads the live portal. Change language or theme in one frame and reload this page to apply it to all sizes.</p>
 <main></main>
 <script>
-for(const [w,h] of [[320,640],[375,812],[430,932],[360,800],[390,844],[414,896],[768,1024],[844,390],[1024,768],[1366,768]]){
+for(const [w,h] of [[320,640],[375,812],[430,932],[360,800],[390,844],[414,896],[480,820],[700,900],[701,900],[768,1024],[844,390],[861,940],[1024,768],[1081,900],[1366,768],[1920,1080]]){
  const box=document.createElement('figure'), title=document.createElement('figcaption'), frame=document.createElement('iframe');
  frame.width=w; frame.height=h; frame.title=title.textContent=w+' × '+h;
- frame.src='./index.html?v=student6';
+ frame.src='./index.html?v=qc7';
  frame.onload=async()=>{
  const doc=frame.contentDocument;
  await doc.fonts.ready;
  const report=()=>{
  const root=doc.documentElement;
  const overflow=root.scrollWidth-root.clientWidth;
+ const rows = new Map();
+ const alignments = [...doc.querySelectorAll('.item:not([hidden])')].some(item=>{
+   const top = item.offsetTop;
+   const icon = item.querySelector('i').offsetTop;
+   if (!rows.has(top)) rows.set(top, icon);
+   return Math.abs(rows.get(top)-icon)>1;
+ });
  const clipped=[...doc.querySelectorAll('a,button,.groups,.card span,h1,h2')].filter(el=>el.clientWidth&&el.scrollWidth>el.clientWidth+2);
- title.textContent=frame.title+' · '+(overflow?overflow+'px overflow':clipped.length?clipped.length+' clipped':'Fits');
+ title.textContent=frame.title+' · '+(overflow?overflow+'px overflow':clipped.length?clipped.length+' clipped':alignments?'Check icons':'Fits');
  };
  new ResizeObserver(report).observe(doc.body);report();
  };
