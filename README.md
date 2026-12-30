@@ -1,7 +1,7 @@
-<a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><img src="./campus.svg" width="100%" alt="Uttara University logo and campus · Open the CSE 67 Evening student portal"></a>
+<a href="https://ihshamim.github.io/UUCSE67/"><img src="./campus.svg" width="100%" alt="Uttara University logo and campus · Open the CSE 67 Evening student portal"></a>
 
 <p align="center">
-  <a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><img src="./open-portal.svg" width="222" height="54" alt="Open student portal"></a>
+  <a href="https://ihshamim.github.io/UUCSE67/"><img src="./open-portal.svg" width="222" height="54" alt="Open student portal"></a>
   <a href="https://www.appsheet.com/start/4c016327-ba3c-45d6-abef-1b029d12acb2#view=Main%20Menu"><img src="./open-appsheet.svg" width="222" height="54" alt="AppSheet"></a>
   <a href="https://erp.uttara.ac.bd/"><img src="./open-erp.svg" width="222" height="54" alt="My UU ERP"></a>
 </p>
@@ -37,7 +37,7 @@ Use **Preview here** to open AppSheet inside the portal. If sign-in stalls, sele
 <details>
 <summary><strong>Development and layout checks</strong></summary>
 
-Serve the repository root with `python -m http.server 8000`. Open [localhost](http://localhost:8000/) or use the [responsive layout check](https://ihshamim.github.io/Uttara-University-UUCSE67/responsive.html) to compare screen sizes. Test both languages, both themes and a search with no matches.
+Serve the repository root with `python -m http.server 8000`. Open [localhost](http://localhost:8000/) or use the [responsive layout check](https://ihshamim.github.io/UUCSE67/responsive.html) to compare screen sizes. Test both languages, both themes and a search with no matches.
 
 | File | Responsibility |
 | --- | --- |
